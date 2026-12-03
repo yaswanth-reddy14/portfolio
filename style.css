@@ -1004,13 +1004,13 @@ li {
   font-weight: 700;
 }
 
-.section-animate {
+.animate-sections .section-animate {
   opacity: 0;
   transform: translateY(26px);
   transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
-.section-animate.visible {
+.animate-sections .section-animate.visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -1172,6 +1172,11 @@ li {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .animate-sections .section-animate {
+    opacity: 1;
+    transform: none;
+  }
+
   *,
   *::before,
   *::after {
